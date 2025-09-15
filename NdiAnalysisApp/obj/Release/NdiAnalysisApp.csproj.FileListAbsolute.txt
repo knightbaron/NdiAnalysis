@@ -1,0 +1,15 @@
+C:\Work\NDI\NdiAnalysisApp\NdiAnalysisApp\bin\Release\NdiAnalysisApp.exe.config
+C:\Work\NDI\NdiAnalysisApp\NdiAnalysisApp\bin\Release\NdiAnalysisApp.exe
+C:\Work\NDI\NdiAnalysisApp\NdiAnalysisApp\bin\Release\NdiAnalysisApp.pdb
+C:\Work\NDI\NdiAnalysisApp\NdiAnalysisApp\obj\Release\NdiAnalysisApp.csproj.AssemblyReference.cache
+C:\Work\NDI\NdiAnalysisApp\NdiAnalysisApp\obj\Release\MainWindow.g.cs
+C:\Work\NDI\NdiAnalysisApp\NdiAnalysisApp\obj\Release\App.g.cs
+C:\Work\NDI\NdiAnalysisApp\NdiAnalysisApp\obj\Release\NdiAnalysisApp_MarkupCompile.cache
+C:\Work\NDI\NdiAnalysisApp\NdiAnalysisApp\obj\Release\NdiAnalysisApp_MarkupCompile.lref
+C:\Work\NDI\NdiAnalysisApp\NdiAnalysisApp\obj\Release\MainWindow.baml
+C:\Work\NDI\NdiAnalysisApp\NdiAnalysisApp\obj\Release\NdiAnalysisApp.g.resources
+C:\Work\NDI\NdiAnalysisApp\NdiAnalysisApp\obj\Release\NdiAnalysisApp.Properties.Resources.resources
+C:\Work\NDI\NdiAnalysisApp\NdiAnalysisApp\obj\Release\NdiAnalysisApp.csproj.GenerateResource.cache
+C:\Work\NDI\NdiAnalysisApp\NdiAnalysisApp\obj\Release\NdiAnalysisApp.csproj.CoreCompileInputs.cache
+C:\Work\NDI\NdiAnalysisApp\NdiAnalysisApp\obj\Release\NdiAnalysisApp.exe
+C:\Work\NDI\NdiAnalysisApp\NdiAnalysisApp\obj\Release\NdiAnalysisApp.pdb

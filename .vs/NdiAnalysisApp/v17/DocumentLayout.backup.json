@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Work\\NDI\\NdiAnalysisApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{883B9BC3-A62B-412C-9A8B-213D9588A768}|NdiAnalysisApp\\NdiAnalysisApp.csproj|c:\\work\\ndi\\ndianalysisapp\\ndianalysisapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{883B9BC3-A62B-412C-9A8B-213D9588A768}|NdiAnalysisApp\\NdiAnalysisApp.csproj|solutionrelative:ndianalysisapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|NdiAnalysisApp||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{883B9BC3-A62B-412C-9A8B-213D9588A768}|NdiAnalysisApp\\NdiAnalysisApp.csproj|c:\\work\\ndi\\ndianalysisapp\\ndianalysisapp\\loglib.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{883B9BC3-A62B-412C-9A8B-213D9588A768}|NdiAnalysisApp\\NdiAnalysisApp.csproj|solutionrelative:ndianalysisapp\\loglib.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{883B9BC3-A62B-412C-9A8B-213D9588A768}|NdiAnalysisApp\\NdiAnalysisApp.csproj|c:\\work\\ndi\\ndianalysisapp\\ndianalysisapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{883B9BC3-A62B-412C-9A8B-213D9588A768}|NdiAnalysisApp\\NdiAnalysisApp.csproj|solutionrelative:ndianalysisapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{883B9BC3-A62B-412C-9A8B-213D9588A768}|NdiAnalysisApp\\NdiAnalysisApp.csproj|c:\\work\\ndi\\ndianalysisapp\\ndianalysisapp\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|a54ad834-9219-4aa6-b589-607af21c3e26"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NdiAnalysisApp",
+              "DocumentMoniker": "C:\\Work\\NDI\\NdiAnalysisApp\\NdiAnalysisApp\\NdiAnalysisApp.csproj",
+              "RelativeDocumentMoniker": "NdiAnalysisApp\\NdiAnalysisApp.csproj",
+              "ToolTip": "C:\\Work\\NDI\\NdiAnalysisApp\\NdiAnalysisApp\\NdiAnalysisApp.csproj",
+              "RelativeToolTip": "NdiAnalysisApp\\NdiAnalysisApp.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-15T15:53:07.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LogLib.cs",
+              "DocumentMoniker": "C:\\Work\\NDI\\NdiAnalysisApp\\NdiAnalysisApp\\LogLib.cs",
+              "RelativeDocumentMoniker": "NdiAnalysisApp\\LogLib.cs",
+              "ToolTip": "C:\\Work\\NDI\\NdiAnalysisApp\\NdiAnalysisApp\\LogLib.cs",
+              "RelativeToolTip": "NdiAnalysisApp\\LogLib.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAADwv1QAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T15:51:28.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Work\\NDI\\NdiAnalysisApp\\NdiAnalysisApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "NdiAnalysisApp\\MainWindow.xaml",
+              "ToolTip": "C:\\Work\\NDI\\NdiAnalysisApp\\NdiAnalysisApp\\MainWindow.xaml",
+              "RelativeToolTip": "NdiAnalysisApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-15T15:49:59.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Work\\NDI\\NdiAnalysisApp\\NdiAnalysisApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "NdiAnalysisApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Work\\NDI\\NdiAnalysisApp\\NdiAnalysisApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "NdiAnalysisApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAwwEMAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T15:49:59.078Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
